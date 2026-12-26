@@ -1,0 +1,19 @@
+{
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Bodi",
+    "style": "",
+    "unit": "paragraph",
+    "gap": 0.28,
+    "para_gap": 0.65,
+    "max_sub_chars": 30
+  },
+  "style": {
+    "grain": 0,
+    "vignette": false,
+    "flicker": 0,
+    "subtitle": "dark",
+    "pace": 1.3,
+    "subtitle_merge": false
+  }
+}
